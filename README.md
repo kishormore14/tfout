@@ -1,9 +1,11 @@
-# `tfout` — Reusable Open-Source Terminal Formatter for HashiCorp Terraform
+# `tfout` — Terminal Output & Banner Formatter for HashiCorp Terraform
 
+[![GitHub Release](https://img.shields.io/github/v/release/kishormore14/tfout)](https://github.com/kishormore14/tfout/releases/latest)
+[![Terraform Registry](https://img.shields.io/badge/Terraform-Registry-623CE4.svg)](https://registry.terraform.io/modules/kishormore14/tfout/utility/latest)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Go Version](https://img.shields.io/badge/Go-1.21%2B-00ADD8.svg)](https://go.dev)
 
-`tfout` is a lightweight, cross-platform CLI tool designed to make **HashiCorp Terraform** terminal output cleaner, more structured, and visually impressive. It transforms raw outputs, command notifications, and JSON payloads into beautifully styled terminal banners, borders, and status cards.
+`tfout` is a lightweight, cross-platform Go CLI tool and companion [Terraform Registry module (`kishormore14/tfout/utility`)](https://registry.terraform.io/modules/kishormore14/tfout/utility/latest) designed to make **HashiCorp Terraform** terminal output cleaner, more structured, and visually clear in local terminals and CI/CD pipelines. It transforms raw Terraform outputs, deployment notifications, and JSON payloads into styled terminal banners, borders, and status cards.
 
 ---
 
@@ -35,14 +37,20 @@
 
 ## Installation
 
+### Use with the Terraform Module (Zero-Install)
+
+Use the official [Terraform Registry module `kishormore14/tfout/utility`](https://registry.terraform.io/modules/kishormore14/tfout/utility/latest) ([`kishormore14/terraform-utility-tfout`](https://github.com/kishormore14/terraform-utility-tfout)) to automatically download and run `tfout` during `terraform apply`.
+
 ### Download Release Binaries
 
-Download the appropriate binary for your platform from the GitHub Releases page:
+Download the appropriate binary for your platform from the [GitHub Releases page](https://github.com/kishormore14/tfout/releases/tag/v1.0.0):
 
-- **Windows**: `tfout_v0.1.0_windows_amd64.exe`
-- **Linux**: `tfout_v0.1.0_linux_amd64`
-- **macOS (Apple Silicon)**: `tfout_v0.1.0_darwin_arm64`
-- **macOS (Intel)**: `tfout_v0.1.0_darwin_amd64`
+- **Windows (amd64)**: `tfout_v1.0.0_windows_amd64.exe`
+- **Windows (arm64)**: `tfout_v1.0.0_windows_arm64.exe`
+- **Linux (amd64)**: `tfout_v1.0.0_linux_amd64`
+- **Linux (arm64)**: `tfout_v1.0.0_linux_arm64`
+- **macOS (Apple Silicon / arm64)**: `tfout_v1.0.0_darwin_arm64`
+- **macOS (Intel / amd64)**: `tfout_v1.0.0_darwin_amd64`
 
 #### Verifying Release Checksums
 
@@ -53,13 +61,13 @@ To verify the integrity of your download:
 sha256sum -c checksums.txt
 
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 tfout_v0.1.0_windows_amd64.exe
+Get-FileHash -Algorithm SHA256 tfout_v1.0.0_windows_amd64.exe
 ```
 
 ### Build from Source
 
 ```bash
-git clone https://github.com/tfout/tfout.git
+git clone https://github.com/kishormore14/tfout.git
 cd tfout
 go build -o tfout ./cmd/tfout
 ```
@@ -195,7 +203,7 @@ Run `tfout doctor` to verify what any environment reports for these variables.
 
 ## JSON Schema Specification (`v1.0`)
 
-The schema definition for `tfout render` is located in [`schema/v1/render-schema.json`](file:///c:/Users/MIPL0027/Downloads/teraafom/schema/v1/render-schema.json).
+The schema definition for `tfout render` is located in [`schema/v1/render-schema.json`](schema/v1/render-schema.json).
 
 ```json
 {
