@@ -43,14 +43,14 @@ Use the official [Terraform Registry module `kishormore14/tfout/utility`](https:
 
 ### Download Release Binaries
 
-Download the appropriate binary for your platform from the [GitHub Releases page](https://github.com/kishormore14/tfout/releases/tag/v1.0.1):
+Download the appropriate binary for your platform from the [GitHub Releases page](https://github.com/kishormore14/tfout/releases/tag/v1.0.0):
 
-- **Windows (amd64)**: `tfout_v1.0.1_windows_amd64.exe`
-- **Windows (arm64)**: `tfout_v1.0.1_windows_arm64.exe`
-- **Linux (amd64)**: `tfout_v1.0.1_linux_amd64`
-- **Linux (arm64)**: `tfout_v1.0.1_linux_arm64`
-- **macOS (Apple Silicon / arm64)**: `tfout_v1.0.1_darwin_arm64`
-- **macOS (Intel / amd64)**: `tfout_v1.0.1_darwin_amd64`
+- **Windows (amd64)**: `tfout_v1.0.0_windows_amd64.exe`
+- **Windows (arm64)**: `tfout_v1.0.0_windows_arm64.exe`
+- **Linux (amd64)**: `tfout_v1.0.0_linux_amd64`
+- **Linux (arm64)**: `tfout_v1.0.0_linux_arm64`
+- **macOS (Apple Silicon / arm64)**: `tfout_v1.0.0_darwin_arm64`
+- **macOS (Intel / amd64)**: `tfout_v1.0.0_darwin_amd64`
 
 #### Verifying Release Checksums
 
@@ -61,7 +61,7 @@ To verify the integrity of your download:
 sha256sum -c checksums.txt
 
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 tfout_v1.0.1_windows_amd64.exe
+Get-FileHash -Algorithm SHA256 tfout_v1.0.0_windows_amd64.exe
 ```
 
 ### Build from Source
